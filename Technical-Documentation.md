@@ -5,5 +5,5 @@ To create this project, one needs to use VisualStudio 2017, and using that creat
 * Teacher can create/delete/edit grade items
 * Teacher can grade grade items
 * Teacher can view grades ✓
-* Teacher can create/delete/edit course rubric
+* Teacher can create/delete/edit course rubric ✓
 * Student can view grades ✓
